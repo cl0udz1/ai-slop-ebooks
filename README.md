@@ -67,18 +67,6 @@ Download any `.epub` and import it into an EPUB reader such as Apple Books, Kobo
 
 The factual titles use compact source notes in the books themselves. Their primary reference material includes NIST’s AI Risk Management Framework, NIST Cybersecurity Framework 2.0, NASA’s robotics material, and Internet Society explanations of the Internet. The cybersecurity titles use a **defensive** perspective and do not contain intrusion, credential-theft, malware, or evasion instructions.
 
-## GitHub Upload
-
-The repository is ready for standard Git hosting. All individual files are well below GitHub’s 100 MB single-file limit; the complete EPUB set is approximately 114 MB. A local Git repository, `.gitattributes`, verification script, hashes, and documentation are included.
-
-```bash
-git remote add origin https://github.com/YOUR-ACCOUNT/ai-slop-ebooks.git
-git branch -M main
-git push -u origin main
-```
-
-The repository is prepared locally only; no remote repository has been created or published.
-
 ## License
 
 The repository is distributed as **UNLICENSED**. Public visibility does not grant reuse rights. See [`LICENSE`](LICENSE).
