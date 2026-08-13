@@ -1,0 +1,18 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local archives and verification by-products
+*.zip
+*.zip.sha256
+
+# EPUB extraction and local reading directories
+*.epub-extracted/
+.calibre/
+
+# Python caches
+__pycache__/
+*.py[cod]
